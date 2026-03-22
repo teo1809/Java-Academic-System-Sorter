@@ -1,0 +1,13 @@
+3
+Ion Popescu
+Str. Mihai Eminescu 10
+45
+3
+Maria Georgescu
+Bd. Independentei 5
+38
+2
+Andrei Ionescu
+Str. Dunarii 7
+50
+5

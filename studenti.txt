@@ -1,0 +1,17 @@
+4
+Ana
+Strada Rozelor 10
+20
+9.50
+Mihai
+Bd. Libertatii 5
+21
+7.80
+Ioana
+Str. Castanilor 3
+22
+8.20
+Andrei
+Str. Dunarii 12
+19
+9.10
